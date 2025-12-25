@@ -1,0 +1,128 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --red: #d01c28;
+  --grey: #2e2e2e;
+  --light-grey: #777;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--grey);
+}
+
+/* ================= NAVBAR ================= */
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1280px;
+  margin: 0 auto;
+  height: 72px;
+  padding: 0 20px;
+}
+
+/* Logo */
+nav img.logo {
+  height: 42px;
+  cursor: pointer;
+}
+
+/* Menu */
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 32px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--grey);
+  font-weight: 500;
+  position: relative;
+}
+
+/* Hover underline animation */
+nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: var(--red);
+  transition: width 0.3s ease;
+}
+
+nav ul li a:hover::after {
+  width: 100%;
+}
+
+/* Navbar Button */
+nav button {
+  all: unset;
+  padding: 8px 18px;
+  background: var(--red);
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+nav button:hover {
+  background: #b81822;
+  transform: translateY(-1px);
+}
+
+/* ================= HERO BUTTONS ================= */
+
+.hero-btn {
+  display: flex;
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.hero-btn button {
+  all: unset;
+  padding: 12px 26px;
+  background: var(--red);
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-btn button:hover {
+  background: #b81822;
+  transform: translateY(-2px);
+}
+
+/* Secondary Button */
+.secondary-btn {
+  background: transparent;
+  color: var(--grey);
+  border: 1px solid var(--grey);
+}
+
+.secondary-btn:hover {
+  background: var(--grey);
+  color: white;
+}
+
+/* ================= SMALL IMPROVEMENTS ================= */
+
+button {
+  border-radius: 2px;
+}
+
+a {
+  cursor: pointer;
+}
